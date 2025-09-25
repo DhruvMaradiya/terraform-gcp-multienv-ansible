@@ -1,0 +1,32 @@
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+terraform.tfvars
+*.auto.tfvars
+crash.log
+override.tf
+override.tf.json
+
+# Ansible
+*.retry
+*.pyc
+__pycache__/
+.vault_pass
+
+# SSH keys (private half)
+devops-key
+*.pem
+id_rsa
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Python (if you add scripts later)
+venv/
+.envterraform/devops-key.pub
